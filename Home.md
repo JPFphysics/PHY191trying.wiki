@@ -15,4 +15,4 @@ using Markdown mode, using Latex: $\omega = 2\pi f$
 
 
 Trying to link this to a child page:
-https://github.com/JPFphysics/PHY191trying/wiki/This-is-a-child-page
+[the child page](https://github.com/JPFphysics/PHY191trying/wiki/This-is-a-child-page)
