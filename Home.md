@@ -13,6 +13,9 @@ https://github.com/JPFphysics/PHY191trying/blob/main/Screen%20Shot%202023-04-08%
 Can we add some equations here?
 using Markdown mode, using Latex: $\omega = 2\pi f$
 
+Try to add a pdf file:
+[how to draw a cat](https://github.com/JPFphysics/PHY191trying/blob/main/How%20to%20draw%20a%20cat.pdf)
+
 
 Trying to link this to a child page:
 [the child page](https://github.com/JPFphysics/PHY191trying/wiki/This-is-a-child-page)
