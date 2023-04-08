@@ -16,6 +16,9 @@ using Markdown mode, using Latex: $\omega = 2\pi f$
 Try to add a pdf file:
 [how to draw a cat](https://github.com/JPFphysics/PHY191trying/blob/main/How%20to%20draw%20a%20cat.pdf)
 
+Try to add a docx file:
+https://github.com/JPFphysics/PHY191trying/blob/main/How%20to%20draw%20a%20cat.docx
+
 
 Trying to link this to a child page:
 [the child page](https://github.com/JPFphysics/PHY191trying/wiki/This-is-a-child-page)
