@@ -11,4 +11,4 @@ and
 
 
 Can we add some equations here?
-\omega
+$\omega$
