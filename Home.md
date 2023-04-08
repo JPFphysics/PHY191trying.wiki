@@ -9,3 +9,6 @@ and
 
 ![](https://github.com/JPFphysics/PHY191trying/blob/main/Screen%20Shot%202023-04-08%20at%201.09.09%20PM.png)
 
+
+Can we add some equations here?
+\omega
