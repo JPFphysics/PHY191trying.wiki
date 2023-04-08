@@ -7,9 +7,11 @@ https://github.com/JPFphysics/PHY191trying/blob/main/Screen%20Shot%202023-04-08%
 and
 
 
-![](https://github.com/JPFphysics/PHY191trying/blob/main/Screen%20Shot%202023-04-08%20at%201.09.09%20PM.png)
+https://github.com/JPFphysics/PHY191trying/blob/main/Screen%20Shot%202023-04-08%20at%201.09.09%20PM.png
 
 
 Can we add some equations here?
 using Markdown mode, using Latex: $\omega = 2\pi f$
 
+
+Trying to link this to a child page:
