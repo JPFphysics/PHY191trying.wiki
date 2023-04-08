@@ -11,4 +11,5 @@ and
 
 
 Can we add some equations here?
-using Markdown mode, using Latex: get $\omega = 2\pi f$
+using Markdown mode, using Latex: $\omega = 2\pi f$
+
